@@ -1,0 +1,113 @@
+
+
+
+.doctor-welcome {
+  background: linear-gradient(120deg, #8e1a2d, #4a0a16);
+  color: white;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.doctor-welcome p {
+  color: #f1d9de;
+}
+
+.doctor-welcome-label {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  font-size: 14px;
+  color: white;
+}
+
+.doctor-welcome-image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.doctor-welcome .btn-light {
+  color: var(--primary);
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.doctor-stat-card {
+  height: 100%;
+  padding: 18px;
+}
+
+.doctor-stat-icon {
+  width: 45px;
+  height: 45px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.doctor-stat-number {
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+
+.appointment-count-card {
+  height: 100%;
+  padding: 20px;
+}
+
+.appointment-count-card h3 {
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.doctor-appointments .form-control,
+.doctor-appointments .form-select {
+  min-height: 42px;
+  border-color: var(--line);
+}
+
+.doctor-appointments .form-control:focus,
+.doctor-appointments .form-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(142, 26, 45, 0.1);
+}
+
+.doctor-home .table th,
+.doctor-appointments .table th {
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.doctor-home .table td,
+.doctor-appointments .table td {
+  color: var(--title);
+  white-space: nowrap;
+}
+
+.badge-cancelled {
+  background: var(--bad-bg);
+  color: var(--bad);
+}
+
+@media (max-width: 576px) {
+  .doctor-welcome {
+    border-radius: 14px;
+  }
+
+  .doctor-welcome h2 {
+    font-size: 23px;
+  }
+}

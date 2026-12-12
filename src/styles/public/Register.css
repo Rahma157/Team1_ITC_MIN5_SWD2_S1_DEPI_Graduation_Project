@@ -1,0 +1,468 @@
+
+.register-page {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  overflow: hidden;
+}
+
+.register-page.arabic {
+  flex-direction: row;
+}
+
+.register-page.english {
+  flex-direction: row-reverse;
+}
+
+/* Form Side */
+
+.register-page .register-content {
+  width: 55%;
+  min-height: 100vh;
+  padding: 30px 7%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-page .register-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.register-page .register-logo {
+  color: #701f3b;
+  font-size: 28px;
+  margin: 0;
+}
+
+.register-page .register-logo span {
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+.register-page .register-language-btn {
+  background: transparent;
+  border: 1px solid #701f3b;
+  color: #701f3b;
+  padding: 9px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.register-page .register-language-btn:hover {
+  background: #701f3b;
+  color: white;
+}
+
+.register-page .register-language-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Register Form */
+
+.register-page .register-form-container {
+  width: 100%;
+  max-width: 450px;
+  margin: 35px auto;
+}
+
+.register-page .register-form-container h1 {
+  color: #701f3b;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.register-page .register-subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.register-page .register-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.register-page .register-input-group label {
+  color: #444;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.register-page .register-input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.register-page .register-input-group input:focus {
+  border-color: #701f3b;
+}
+
+/* Phone Input Alignment */
+
+.register-page.arabic .register-input-group input[type="tel"] {
+  text-align: right;
+}
+
+.register-page.english .register-input-group input[type="tel"] {
+  text-align: left;
+}
+
+/* Password */
+
+.register-page .register-password-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.register-page .register-password-wrapper input {
+  padding-inline-end: 65px;
+}
+
+.register-page .register-password-wrapper button {
+  position: absolute;
+  inset-inline-end: 12px;
+  background: none;
+  border: none;
+  color: #701f3b;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* Submit Button */
+
+.register-page .register-submit-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  background: #701f3b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-page .register-submit-btn:hover {
+  background: #54152c;
+}
+
+/* Login Link */
+
+.register-page .register-login-text {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 22px;
+}
+
+.register-page .register-login-text span {
+  color: #701f3b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Image Side */
+
+.register-page .register-image {
+  width: 45%;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.register-page .register-image img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  inset: 0;
+}
+
+.register-page .register-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(75, 15, 40, 0.95) 0%,
+    rgba(112, 31, 59, 0.45) 45%,
+    rgba(112, 31, 59, 0.05) 100%
+  );
+}
+
+.register-page .register-image-overlay {
+  position: relative;
+  z-index: 1;
+  color: white;
+  padding: 45px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.register-page .register-image-overlay h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.register-page .register-image-overlay p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Full Screen Language Loading */
+
+.register-page .language-loading {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.register-page .loading-logo {
+  color: #701f3b;
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.register-page .loading-logo span {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.register-page .loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #eadce2;
+  border-top: 5px solid #701f3b;
+  border-radius: 50%;
+  animation: shifaRegister-loadingSpin 0.8s linear infinite;
+}
+
+.register-page .language-loading p {
+  color: #701f3b;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+@keyframes shifaRegister-loadingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* Language Direction Animation */
+
+.register-page.arabic .register-image,
+.register-page.arabic .register-content {
+  animation: registerSlideArabic 0.6s ease;
+}
+
+.register-page.english .register-image,
+.register-page.english .register-content {
+  animation: registerSlideEnglish 0.6s ease;
+}
+
+@keyframes shifaRegister-registerSlideArabic {
+  from {
+    opacity: 0.5;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes shifaRegister-registerSlideEnglish {
+  from {
+    opacity: 0.5;
+    transform: translateX(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .register-page {
+    flex-direction: column !important;
+  }
+
+  .register-page .register-content {
+    width: 100%;
+    padding: 25px 7%;
+  }
+
+  .register-page .register-image {
+    display: none;
+  }
+
+  .register-page .register-form-container {
+    margin: 40px auto;
+  }
+}
+
+
+/* Registration Success Message */
+
+.register-page .register-success-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(35, 15, 25, 0.55);
+  backdrop-filter: blur(6px);
+  animation: shifaRegister-successFadeIn 0.3s ease;
+}
+
+.register-page .register-success-box {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 25px;
+  text-align: center;
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+  animation: shifaRegister-successPop 0.35s ease;
+}
+
+.register-page .register-success-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e7f6ed;
+  color: #269653;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.register-page .register-success-box h2 {
+  color: #701f3b;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.register-page .register-success-box p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.register-page .register-success-box button {
+  min-width: 130px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #701f3b;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-page .register-success-box button:hover {
+  background: #54152c;
+  transform: translateY(-2px);
+}
+
+.register-page .register-error-message {
+  color: #c62828;
+  font-size: 14px;
+  margin: 5px 0 12px;
+}
+
+@keyframes shifaRegister-successFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes shifaRegister-successPop {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.register-page .register-success-box p:last-child {
+  margin-bottom: 0;
+}
+
+html[data-bs-theme="dark"] .register-page .register-content {
+  background: #21191c;
+  color: #f7e9ed;
+}
+
+html[data-bs-theme="dark"] .register-page .register-form-container h1,
+html[data-bs-theme="dark"] .register-page .register-input-group label {
+  color: #f7e9ed;
+}
+
+html[data-bs-theme="dark"] .register-page .register-input-group input {
+  background: #30252a;
+  border-color: #59404a;
+  color: #fff;
+}
+
+html[data-bs-theme="dark"] .register-page .register-subtitle,
+html[data-bs-theme="dark"] .register-page .register-login-text {
+  color: #cbbbc1;
+}
+
+html[data-bs-theme="dark"] .register-page .register-success-box {
+  background: #30252a;
+  color: #f7e9ed;
+}
+

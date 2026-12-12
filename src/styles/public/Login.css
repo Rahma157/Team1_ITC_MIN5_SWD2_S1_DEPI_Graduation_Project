@@ -1,0 +1,423 @@
+
+/* General */
+
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+/* Image Section */
+
+.login-page .login-image {
+  flex: 0 0 45%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-page .login-image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.login-page .image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(75, 0, 10, 0.85),
+    transparent 65%
+  );
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  padding: 40px;
+  color: white;
+}
+
+.login-page .image-overlay h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.login-page .image-overlay p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Form Section */
+
+.login-page .login-content {
+  flex: 1;
+  padding: 30px 55px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+
+.login-page .login-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-page .logo {
+  color: #8b1020;
+  font-size: 28px;
+}
+
+.login-page .logo span {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.login-page .language-btn {
+  background: white;
+  border: 1px solid #ead6d6;
+  padding: 10px 18px;
+  border-radius: 20px;
+
+  cursor: pointer;
+  color: #8b1020;
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+.login-page .language-btn:hover {
+  background-color: #fff0f1;
+}
+
+/* Form Container */
+
+.login-page .login-form-container {
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+}
+
+.login-page .login-form-container h1 {
+  color: #75101a;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.login-page .subtitle {
+  color: #888;
+  margin-bottom: 35px;
+  line-height: 1.7;
+}
+
+/* Input Groups */
+
+.login-page .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.login-page .input-group label {
+  color: #4d2529;
+  font-weight: bold;
+}
+
+.login-page .input-group input {
+  width: 100%;
+  padding: 15px;
+
+  border: 1px solid #eadada;
+  border-radius: 25px;
+
+  outline: none;
+  font-size: 14px;
+
+  background-color: #fff;
+  color: #333;
+
+  transition: 0.3s;
+}
+
+.login-page .input-group input:focus {
+  border-color: #991b2b;
+  box-shadow: 0 0 5px rgba(153, 27, 43, 0.12);
+}
+
+/* Password */
+
+.login-page .password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.login-page .password-wrapper input {
+  padding-left: 75px;
+}
+
+.login-page .toggle-password {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  background: transparent;
+  border: none;
+
+  color: #991b2b;
+  font-size: 13px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.login-page .toggle-password:hover {
+  color: #650b17;
+}
+
+/* Form Options */
+
+.login-page .form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 13px;
+  margin: 25px 0;
+  gap: 10px;
+}
+
+.login-page .remember {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+
+.login-page .remember input {
+  accent-color: #991b2b;
+}
+
+.login-page .form-options a {
+  color: #991b2b;
+  text-decoration: none;
+}
+
+/* Login Button */
+
+.login-page .login-btn {
+  width: 100%;
+  padding: 15px;
+
+  background-color: #8b1020;
+  color: white;
+
+  border: none;
+  border-radius: 25px;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.login-page .login-btn:hover {
+  background-color: #650b17;
+  transform: translateY(-2px);
+}
+
+/* Register */
+
+.login-page .register-text {
+  text-align: center;
+  margin-top: 25px;
+
+  color: #777;
+  font-size: 14px;
+}
+
+.login-page .register-text span {
+  color: #991b2b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Language Layout */
+
+/* Arabic */
+
+.login-page.arabic {
+  flex-direction: row;
+}
+
+/* English */
+
+.login-page.english {
+  flex-direction: row-reverse;
+}
+
+/* Language Animation */
+
+.login-page.arabic .login-image,
+.login-page.arabic .login-content {
+  animation: slideArabic 0.6s ease;
+}
+
+.login-page.english .login-image,
+.login-page.english .login-content {
+  animation: slideEnglish 0.6s ease;
+}
+
+@keyframes shifaLogin-slideArabic {
+  from {
+    opacity: 0.5;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes shifaLogin-slideEnglish {
+  from {
+    opacity: 0.5;
+    transform: translateX(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .login-page,
+  .login-page.english,
+  .login-page.arabic {
+    flex-direction: column;
+  }
+
+  .login-page .login-image {
+    flex: none;
+    width: 100%;
+    height: 280px;
+  }
+
+  .login-page .login-content {
+    width: 100%;
+    padding: 25px;
+    min-height: 600px;
+  }
+
+  .login-page .login-form-container {
+    padding: 35px 0;
+  }
+
+  .login-page .login-form-container h1 {
+    font-size: 26px;
+  }
+
+  .login-page .image-overlay {
+    padding: 25px;
+  }
+
+  .login-page .image-overlay h2 {
+    font-size: 24px;
+  }
+}
+
+
+/* Full Screen Language Loading */
+
+.login-page .language-loading {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.login-page .loading-logo {
+  color: #701f3b;
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.login-page .loading-logo span {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.login-page .loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #eadce2;
+  border-top: 5px solid #701f3b;
+  border-radius: 50%;
+  animation: shifaLogin-loadingSpin 0.8s linear infinite;
+}
+
+.login-page .language-loading p {
+  color: #701f3b;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+@keyframes shifaLogin-loadingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.login-page .login-error-message {
+  color: #c62828;
+  font-size: 14px;
+  margin: 5px 0 12px;
+}
+
+html[data-bs-theme="dark"] .login-page .login-content {
+  background: #21191c;
+  color: #f7e9ed;
+}
+
+html[data-bs-theme="dark"] .login-page .login-form-container h1,
+html[data-bs-theme="dark"] .login-page .input-group label {
+  color: #f7e9ed;
+}
+
+html[data-bs-theme="dark"] .login-page .input-group input {
+  background: #30252a;
+  border-color: #59404a;
+  color: #fff;
+}
+
+html[data-bs-theme="dark"] .login-page .subtitle,
+html[data-bs-theme="dark"] .login-page .register-text {
+  color: #cbbbc1;
+}
+

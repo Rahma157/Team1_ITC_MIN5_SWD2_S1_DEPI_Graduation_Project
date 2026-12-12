@@ -1,0 +1,2621 @@
+{
+  "Register (patient)": {
+    "status": 201,
+    "body": {
+      "status": "success",
+      "data": {
+        "token": "<jwt-token>",
+        "user": {
+          "name": "Sara Mohamed",
+          "email": "sara.new@ehr.demo",
+          "role": "patient",
+          "isActive": true,
+          "createdAt": "2026-12-11T12:47:19.613Z",
+          "id": "6b1bf0d7b1d4a7843a1d28ee"
+        }
+      }
+    }
+  },
+  "Login (patient)": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "token": "<jwt-token>",
+        "user": {
+          "name": "Sara Mohamed",
+          "email": "patient@ehr.demo",
+          "role": "patient",
+          "isActive": true,
+          "createdAt": "2026-12-11T12:47:15.880Z",
+          "id": "6b1bf0d30e61a1a827a89b12"
+        }
+      }
+    }
+  },
+  "Login (doctor)": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "token": "<jwt-token>",
+        "user": {
+          "name": "Dr. Ahmed Hassan",
+          "email": "doctor@ehr.demo",
+          "role": "doctor",
+          "isActive": true,
+          "createdAt": "2026-12-11T12:47:15.743Z",
+          "phone": "01012345678",
+          "specialty": "Cardiology",
+          "id": "6b1bf0d30e61a1a827a89b0e"
+        }
+      }
+    }
+  },
+  "Login (admin)": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "token": "<jwt-token>",
+        "user": {
+          "name": "Admin Demo",
+          "email": "admin@ehr.demo",
+          "role": "admin",
+          "isActive": true,
+          "createdAt": "2026-12-11T12:47:15.661Z",
+          "id": "6b1bf0d30e61a1a827a89b0c"
+        }
+      }
+    }
+  },
+  "Login - wrong password (401)": {
+    "status": 401,
+    "body": {
+      "status": "fail",
+      "data": {
+        "message": "Email or password is incorrect"
+      }
+    }
+  },
+  "Me": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "user": {
+          "name": "Sara Mohamed",
+          "email": "patient@ehr.demo",
+          "role": "patient",
+          "isActive": true,
+          "createdAt": "2026-12-11T12:47:15.880Z",
+          "id": "6b1bf0d30e61a1a827a89b12"
+        }
+      }
+    }
+  },
+  "My profile": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "patient": {
+          "user": "6b1bf0d30e61a1a827a89b12",
+          "dateOfBirth": "1994-05-12T00:00:00.000Z",
+          "gender": "female",
+          "bloodType": "O+",
+          "doctors": [
+            "6b1bf0d30e61a1a827a89b0e"
+          ],
+          "allergies": [
+            "Penicillin"
+          ],
+          "chronicConditions": [
+            "Mild anemia"
+          ],
+          "createdAt": "2026-12-11T12:47:16.020Z",
+          "updatedAt": "2026-12-11T12:47:16.029Z",
+          "address": "Cairo, Egypt",
+          "height": 165,
+          "medicalHistory": "Appendectomy in 2015.",
+          "phone": "01099988877",
+          "weight": 62,
+          "id": "6b1bf0d40e61a1a827a89b16",
+          "name": "Sara Mohamed",
+          "email": "patient@ehr.demo",
+          "doctorsInfo": [
+            {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "specialty": "Cardiology",
+              "phone": "01012345678"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "My lab results": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 5,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 5,
+        "totalPages": 1
+      },
+      "data": {
+        "labResults": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Hemoglobin",
+            "value": 9.8,
+            "unit": "g/dL",
+            "referenceMin": 12,
+            "referenceMax": 16,
+            "date": "2026-12-06T12:47:16.034Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "low",
+            "createdAt": "2026-12-11T12:47:16.035Z",
+            "updatedAt": "2026-12-11T12:47:16.035Z",
+            "id": "6b1bf0d40e61a1a827a89b1e",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Fasting Glucose",
+            "value": 92,
+            "unit": "mg/dL",
+            "referenceMin": 70,
+            "referenceMax": 100,
+            "date": "2026-12-03T12:47:16.036Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "normal",
+            "createdAt": "2026-12-11T12:47:16.037Z",
+            "updatedAt": "2026-12-11T12:47:16.037Z",
+            "id": "6b1bf0d40e61a1a827a89b20",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Total Cholesterol",
+            "value": 238,
+            "unit": "mg/dL",
+            "referenceMin": 125,
+            "referenceMax": 200,
+            "date": "2026-11-29T12:47:16.039Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "high",
+            "createdAt": "2026-12-11T12:47:16.039Z",
+            "updatedAt": "2026-12-11T12:47:16.039Z",
+            "id": "6b1bf0d40e61a1a827a89b22",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Vitamin D",
+            "value": 18,
+            "unit": "ng/mL",
+            "referenceMin": 30,
+            "referenceMax": 100,
+            "date": "2026-11-21T12:47:16.040Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "low",
+            "createdAt": "2026-12-11T12:47:16.041Z",
+            "updatedAt": "2026-12-11T12:47:16.041Z",
+            "id": "6b1bf0d40e61a1a827a89b24",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Creatinine",
+            "value": 0.8,
+            "unit": "mg/dL",
+            "referenceMin": 0.6,
+            "referenceMax": 1.2,
+            "date": "2026-11-16T12:47:16.042Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "normal",
+            "createdAt": "2026-12-11T12:47:16.043Z",
+            "updatedAt": "2026-12-11T12:47:16.043Z",
+            "id": "6b1bf0d40e61a1a827a89b26",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "My medications": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 3,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 3,
+        "totalPages": 1
+      },
+      "data": {
+        "medications": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Ferrous sulfate",
+            "dose": "325 mg",
+            "frequency": "Twice daily",
+            "startDate": "2026-12-06T12:47:16.048Z",
+            "isActive": true,
+            "createdAt": "2026-12-11T12:47:16.049Z",
+            "updatedAt": "2026-12-11T12:47:16.049Z",
+            "id": "6b1bf0d40e61a1a827a89b2e",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Vitamin D3",
+            "dose": "1000 IU",
+            "frequency": "Once daily",
+            "startDate": "2026-11-21T12:47:16.050Z",
+            "isActive": true,
+            "createdAt": "2026-12-11T12:47:16.050Z",
+            "updatedAt": "2026-12-11T12:47:16.050Z",
+            "id": "6b1bf0d40e61a1a827a89b30",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Paracetamol",
+            "dose": "500 mg",
+            "frequency": "When needed",
+            "startDate": "2026-11-01T12:47:16.051Z",
+            "endDate": "2026-11-11T12:47:16.051Z",
+            "isActive": false,
+            "createdAt": "2026-12-11T12:47:16.052Z",
+            "updatedAt": "2026-12-11T12:47:16.052Z",
+            "id": "6b1bf0d40e61a1a827a89b32",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "My appointments": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 4,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 4,
+        "totalPages": 1
+      },
+      "data": {
+        "appointments": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-12-20T13:00:00.000Z",
+            "reason": "Review cholesterol result",
+            "status": "scheduled",
+            "createdAt": "2026-12-11T12:47:16.058Z",
+            "updatedAt": "2026-12-11T12:47:16.058Z",
+            "id": "6b1bf0d40e61a1a827a89b38",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-12-13T10:00:00.000Z",
+            "reason": "Follow-up: anemia",
+            "status": "scheduled",
+            "createdAt": "2026-12-11T12:47:16.056Z",
+            "updatedAt": "2026-12-11T12:47:16.056Z",
+            "id": "6b1bf0d40e61a1a827a89b36",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-11-27T12:47:16.059Z",
+            "reason": "Routine check-up",
+            "status": "completed",
+            "createdAt": "2026-12-11T12:47:16.059Z",
+            "updatedAt": "2026-12-11T12:47:16.059Z",
+            "id": "6b1bf0d40e61a1a827a89b3a",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-11-11T12:47:16.060Z",
+            "reason": "Fatigue",
+            "status": "cancelled",
+            "createdAt": "2026-12-11T12:47:16.060Z",
+            "updatedAt": "2026-12-11T12:47:16.060Z",
+            "id": "6b1bf0d40e61a1a827a89b3c",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01099988877"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Edit my profile": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "patient": {
+          "user": "6b1bf0d30e61a1a827a89b12",
+          "dateOfBirth": "1994-05-12T00:00:00.000Z",
+          "gender": "female",
+          "bloodType": "O+",
+          "doctors": [
+            "6b1bf0d30e61a1a827a89b0e"
+          ],
+          "phone": "01000000000",
+          "address": "Cairo, Egypt",
+          "height": 165,
+          "weight": 62,
+          "allergies": [
+            "Penicillin"
+          ],
+          "chronicConditions": [
+            "Mild anemia"
+          ],
+          "medicalHistory": "Appendectomy in 2015.",
+          "createdAt": "2026-12-11T12:47:16.020Z",
+          "updatedAt": "2026-12-11T12:47:20.040Z",
+          "id": "6b1bf0d40e61a1a827a89b16",
+          "name": "Sara Mohamed",
+          "email": "patient@ehr.demo",
+          "doctorsInfo": [
+            {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "specialty": "Cardiology",
+              "phone": "01012345678"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "My notes": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 2,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 2,
+        "totalPages": 1
+      },
+      "data": {
+        "notes": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "text": "Patient reports fatigue and dizziness. Hemoglobin is low - started iron, recheck CBC in 2 weeks.",
+            "createdAt": "2026-12-06T12:47:16.063Z",
+            "updatedAt": "2026-12-06T12:47:16.063Z",
+            "id": "6b1bf0d40e61a1a827a89b40",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "text": "Cholesterol is high. Advised diet changes and exercise; recheck in 3 months.",
+            "createdAt": "2026-11-29T12:47:16.064Z",
+            "updatedAt": "2026-11-29T12:47:16.064Z",
+            "id": "6b1bf0d40e61a1a827a89b42",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "My patients": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 1,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": {
+        "patients": [
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "dateOfBirth": "1994-05-12T00:00:00.000Z",
+            "gender": "female",
+            "bloodType": "O+",
+            "doctors": [
+              "6b1bf0d30e61a1a827a89b0e"
+            ],
+            "allergies": [
+              "Penicillin"
+            ],
+            "chronicConditions": [
+              "Mild anemia"
+            ],
+            "createdAt": "2026-12-11T12:47:16.020Z",
+            "updatedAt": "2026-12-11T12:47:20.040Z",
+            "address": "Cairo, Egypt",
+            "height": 165,
+            "medicalHistory": "Appendectomy in 2015.",
+            "phone": "01000000000",
+            "weight": 62,
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "doctorsInfo": [
+              {
+                "id": "6b1bf0d30e61a1a827a89b0e"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "My patients - search": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 1,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": {
+        "patients": [
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "dateOfBirth": "1994-05-12T00:00:00.000Z",
+            "gender": "female",
+            "bloodType": "O+",
+            "doctors": [
+              "6b1bf0d30e61a1a827a89b0e"
+            ],
+            "allergies": [
+              "Penicillin"
+            ],
+            "chronicConditions": [
+              "Mild anemia"
+            ],
+            "createdAt": "2026-12-11T12:47:16.020Z",
+            "updatedAt": "2026-12-11T12:47:20.040Z",
+            "address": "Cairo, Egypt",
+            "height": 165,
+            "medicalHistory": "Appendectomy in 2015.",
+            "phone": "01000000000",
+            "weight": 62,
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "doctorsInfo": [
+              {
+                "id": "6b1bf0d30e61a1a827a89b0e"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "Patient file": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "patient": {
+          "user": "6b1bf0d30e61a1a827a89b12",
+          "dateOfBirth": "1994-05-12T00:00:00.000Z",
+          "gender": "female",
+          "bloodType": "O+",
+          "doctors": [
+            "6b1bf0d30e61a1a827a89b0e"
+          ],
+          "allergies": [
+            "Penicillin"
+          ],
+          "chronicConditions": [
+            "Mild anemia"
+          ],
+          "createdAt": "2026-12-11T12:47:16.020Z",
+          "updatedAt": "2026-12-11T12:47:20.040Z",
+          "address": "Cairo, Egypt",
+          "height": 165,
+          "medicalHistory": "Appendectomy in 2015.",
+          "phone": "01000000000",
+          "weight": 62,
+          "id": "6b1bf0d40e61a1a827a89b16",
+          "name": "Sara Mohamed",
+          "email": "patient@ehr.demo",
+          "doctorsInfo": [
+            {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "specialty": "Cardiology",
+              "phone": "01012345678"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "Patient file - not my patient (403)": {
+    "status": 403,
+    "body": {
+      "status": "fail",
+      "data": {
+        "message": "You do not have access to this patient"
+      }
+    }
+  },
+  "Patient lab results": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 5,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 5,
+        "totalPages": 1
+      },
+      "data": {
+        "labResults": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Hemoglobin",
+            "value": 9.8,
+            "unit": "g/dL",
+            "referenceMin": 12,
+            "referenceMax": 16,
+            "date": "2026-12-06T12:47:16.034Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "low",
+            "createdAt": "2026-12-11T12:47:16.035Z",
+            "updatedAt": "2026-12-11T12:47:16.035Z",
+            "id": "6b1bf0d40e61a1a827a89b1e",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Fasting Glucose",
+            "value": 92,
+            "unit": "mg/dL",
+            "referenceMin": 70,
+            "referenceMax": 100,
+            "date": "2026-12-03T12:47:16.036Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "normal",
+            "createdAt": "2026-12-11T12:47:16.037Z",
+            "updatedAt": "2026-12-11T12:47:16.037Z",
+            "id": "6b1bf0d40e61a1a827a89b20",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Total Cholesterol",
+            "value": 238,
+            "unit": "mg/dL",
+            "referenceMin": 125,
+            "referenceMax": 200,
+            "date": "2026-11-29T12:47:16.039Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "high",
+            "createdAt": "2026-12-11T12:47:16.039Z",
+            "updatedAt": "2026-12-11T12:47:16.039Z",
+            "id": "6b1bf0d40e61a1a827a89b22",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Vitamin D",
+            "value": 18,
+            "unit": "ng/mL",
+            "referenceMin": 30,
+            "referenceMax": 100,
+            "date": "2026-11-21T12:47:16.040Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "low",
+            "createdAt": "2026-12-11T12:47:16.041Z",
+            "updatedAt": "2026-12-11T12:47:16.041Z",
+            "id": "6b1bf0d40e61a1a827a89b24",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Creatinine",
+            "value": 0.8,
+            "unit": "mg/dL",
+            "referenceMin": 0.6,
+            "referenceMax": 1.2,
+            "date": "2026-11-16T12:47:16.042Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "normal",
+            "createdAt": "2026-12-11T12:47:16.043Z",
+            "updatedAt": "2026-12-11T12:47:16.043Z",
+            "id": "6b1bf0d40e61a1a827a89b26",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Add lab result": {
+    "status": 201,
+    "body": {
+      "status": "success",
+      "data": {
+        "labResult": {
+          "patient": "6b1bf0d40e61a1a827a89b16",
+          "testName": "Hemoglobin",
+          "value": 9.8,
+          "unit": "g/dL",
+          "referenceMin": 12,
+          "referenceMax": 16,
+          "date": "2026-11-20T09:30:00.000Z",
+          "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+          "status": "low",
+          "createdAt": "2026-12-11T12:47:20.117Z",
+          "updatedAt": "2026-12-11T12:47:20.117Z",
+          "id": "6b1bf0d8b1d4a7843a1d2946",
+          "orderedByInfo": {
+            "id": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Dr. Ahmed Hassan"
+          },
+          "patientInfo": {
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "phone": "01000000000"
+          }
+        }
+      }
+    }
+  },
+  "Patient medications": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 3,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 3,
+        "totalPages": 1
+      },
+      "data": {
+        "medications": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Ferrous sulfate",
+            "dose": "325 mg",
+            "frequency": "Twice daily",
+            "startDate": "2026-12-06T12:47:16.048Z",
+            "isActive": true,
+            "createdAt": "2026-12-11T12:47:16.049Z",
+            "updatedAt": "2026-12-11T12:47:16.049Z",
+            "id": "6b1bf0d40e61a1a827a89b2e",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Vitamin D3",
+            "dose": "1000 IU",
+            "frequency": "Once daily",
+            "startDate": "2026-11-21T12:47:16.050Z",
+            "isActive": true,
+            "createdAt": "2026-12-11T12:47:16.050Z",
+            "updatedAt": "2026-12-11T12:47:16.050Z",
+            "id": "6b1bf0d40e61a1a827a89b30",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Paracetamol",
+            "dose": "500 mg",
+            "frequency": "When needed",
+            "startDate": "2026-11-01T12:47:16.051Z",
+            "endDate": "2026-11-11T12:47:16.051Z",
+            "isActive": false,
+            "createdAt": "2026-12-11T12:47:16.052Z",
+            "updatedAt": "2026-12-11T12:47:16.052Z",
+            "id": "6b1bf0d40e61a1a827a89b32",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Prescribe medication": {
+    "status": 201,
+    "body": {
+      "status": "success",
+      "data": {
+        "medication": {
+          "patient": "6b1bf0d40e61a1a827a89b16",
+          "doctor": "6b1bf0d30e61a1a827a89b0e",
+          "name": "Ferrous sulfate",
+          "dose": "325 mg",
+          "frequency": "twice daily",
+          "startDate": "2026-12-01T00:00:00.000Z",
+          "isActive": true,
+          "createdAt": "2026-12-11T12:47:20.142Z",
+          "updatedAt": "2026-12-11T12:47:20.142Z",
+          "id": "6b1bf0d8b1d4a7843a1d2958",
+          "doctorInfo": {
+            "id": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Dr. Ahmed Hassan",
+            "specialty": "Cardiology"
+          },
+          "patientInfo": {
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "phone": "01000000000"
+          }
+        }
+      }
+    }
+  },
+  "Update / stop medication": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "medication": {
+          "patient": "6b1bf0d40e61a1a827a89b16",
+          "doctor": "6b1bf0d30e61a1a827a89b0e",
+          "name": "Ferrous sulfate",
+          "dose": "325 mg",
+          "frequency": "twice daily",
+          "startDate": "2026-12-01T00:00:00.000Z",
+          "isActive": false,
+          "createdAt": "2026-12-11T12:47:20.142Z",
+          "updatedAt": "2026-12-11T12:47:20.156Z",
+          "id": "6b1bf0d8b1d4a7843a1d2958",
+          "doctorInfo": {
+            "id": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Dr. Ahmed Hassan",
+            "specialty": "Cardiology"
+          },
+          "patientInfo": {
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "phone": "01000000000"
+          }
+        }
+      }
+    }
+  },
+  "Patient notes": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 2,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 2,
+        "totalPages": 1
+      },
+      "data": {
+        "notes": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "text": "Patient reports fatigue and dizziness. Hemoglobin is low - started iron, recheck CBC in 2 weeks.",
+            "createdAt": "2026-12-06T12:47:16.063Z",
+            "updatedAt": "2026-12-06T12:47:16.063Z",
+            "id": "6b1bf0d40e61a1a827a89b40",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "text": "Cholesterol is high. Advised diet changes and exercise; recheck in 3 months.",
+            "createdAt": "2026-11-29T12:47:16.064Z",
+            "updatedAt": "2026-11-29T12:47:16.064Z",
+            "id": "6b1bf0d40e61a1a827a89b42",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Add note": {
+    "status": 201,
+    "body": {
+      "status": "success",
+      "data": {
+        "note": {
+          "patient": "6b1bf0d40e61a1a827a89b16",
+          "doctor": "6b1bf0d30e61a1a827a89b0e",
+          "text": "Patient reports fatigue. Recheck CBC in 2 weeks.",
+          "createdAt": "2026-12-11T12:47:20.182Z",
+          "updatedAt": "2026-12-11T12:47:20.182Z",
+          "id": "6b1bf0d8b1d4a7843a1d2973",
+          "doctorInfo": {
+            "id": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Dr. Ahmed Hassan",
+            "specialty": "Cardiology"
+          },
+          "patientInfo": {
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "phone": "01000000000"
+          }
+        }
+      }
+    }
+  },
+  "Book appointment": {
+    "status": 201,
+    "body": {
+      "status": "success",
+      "data": {
+        "appointment": {
+          "patient": "6b1bf0d40e61a1a827a89b16",
+          "doctor": "6b1bf0d30e61a1a827a89b0e",
+          "date": "2026-12-20T10:00:00.000Z",
+          "reason": "Follow-up",
+          "status": "scheduled",
+          "createdAt": "2026-12-11T12:47:20.195Z",
+          "updatedAt": "2026-12-11T12:47:20.195Z",
+          "id": "6b1bf0d8b1d4a7843a1d297c",
+          "doctorInfo": {
+            "id": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Dr. Ahmed Hassan",
+            "specialty": "Cardiology"
+          },
+          "patientInfo": {
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "phone": "01000000000"
+          }
+        }
+      }
+    }
+  },
+  "Update / cancel appointment": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "appointment": {
+          "patient": "6b1bf0d40e61a1a827a89b16",
+          "doctor": "6b1bf0d30e61a1a827a89b0e",
+          "date": "2026-12-20T10:00:00.000Z",
+          "reason": "Follow-up",
+          "status": "cancelled",
+          "createdAt": "2026-12-11T12:47:20.195Z",
+          "updatedAt": "2026-12-11T12:47:20.209Z",
+          "id": "6b1bf0d8b1d4a7843a1d297c",
+          "doctorInfo": {
+            "id": "6b1bf0d30e61a1a827a89b0e",
+            "name": "Dr. Ahmed Hassan",
+            "specialty": "Cardiology"
+          },
+          "patientInfo": {
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "phone": "01000000000"
+          }
+        }
+      }
+    }
+  },
+  "List users": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 2,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 2,
+        "totalPages": 1
+      },
+      "data": {
+        "users": [
+          {
+            "name": "Dr. Mona Ali",
+            "email": "doctor2@ehr.demo",
+            "role": "doctor",
+            "isActive": true,
+            "createdAt": "2026-12-11T12:47:15.812Z",
+            "phone": "01023456789",
+            "specialty": "Internal Medicine",
+            "id": "6b1bf0d30e61a1a827a89b10"
+          },
+          {
+            "name": "Dr. Ahmed Hassan",
+            "email": "doctor@ehr.demo",
+            "role": "doctor",
+            "isActive": true,
+            "createdAt": "2026-12-11T12:47:15.743Z",
+            "phone": "01012345678",
+            "specialty": "Cardiology",
+            "id": "6b1bf0d30e61a1a827a89b0e"
+          }
+        ]
+      }
+    }
+  },
+  "Create doctor": {
+    "status": 201,
+    "body": {
+      "status": "success",
+      "data": {
+        "user": {
+          "name": "Dr. Youssef Nabil",
+          "email": "youssef@ehr.demo",
+          "role": "doctor",
+          "isActive": true,
+          "createdAt": "2026-12-11T12:47:20.225Z",
+          "id": "6b1bf0d8b1d4a7843a1d2990"
+        }
+      }
+    }
+  },
+  "Disable user": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "user": {
+          "name": "Dr. Youssef Nabil",
+          "email": "youssef@ehr.demo",
+          "role": "doctor",
+          "isActive": false,
+          "createdAt": "2026-12-11T12:47:20.225Z",
+          "id": "6b1bf0d8b1d4a7843a1d2990"
+        }
+      }
+    }
+  },
+  "Set patient doctors": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "patient": {
+          "user": "6b1bf0d30e61a1a827a89b12",
+          "dateOfBirth": "1994-05-12T00:00:00.000Z",
+          "gender": "female",
+          "bloodType": "O+",
+          "doctors": [
+            "6b1bf0d30e61a1a827a89b0e"
+          ],
+          "allergies": [
+            "Penicillin"
+          ],
+          "chronicConditions": [
+            "Mild anemia"
+          ],
+          "createdAt": "2026-12-11T12:47:16.020Z",
+          "updatedAt": "2026-12-11T12:47:20.040Z",
+          "address": "Cairo, Egypt",
+          "height": 165,
+          "medicalHistory": "Appendectomy in 2015.",
+          "phone": "01000000000",
+          "weight": 62,
+          "id": "6b1bf0d40e61a1a827a89b16",
+          "name": "Sara Mohamed",
+          "email": "patient@ehr.demo",
+          "doctorsInfo": [
+            {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "specialty": "Cardiology",
+              "phone": "01012345678"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "Audit logs": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 10,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 22,
+        "totalPages": 3
+      },
+      "data": {
+        "auditLogs": [
+          {
+            "user": "6b1bf0d30e61a1a827a89b0c",
+            "action": "UPDATE",
+            "resource": "Patient",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.315Z",
+            "id": "6b1bf0d8b1d4a7843a1d299f",
+            "userInfo": {
+              "name": "Admin Demo",
+              "email": "admin@ehr.demo",
+              "role": "admin"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0c",
+            "action": "UPDATE",
+            "resource": "User",
+            "resourceId": "6b1bf0d8b1d4a7843a1d2990",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.302Z",
+            "id": "6b1bf0d8b1d4a7843a1d2997",
+            "userInfo": {
+              "name": "Admin Demo",
+              "email": "admin@ehr.demo",
+              "role": "admin"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0c",
+            "action": "CREATE",
+            "resource": "User",
+            "resourceId": "6b1bf0d8b1d4a7843a1d2990",
+            "ip": "127.0.0.1",
+            "statusCode": 201,
+            "createdAt": "2026-12-11T12:47:20.294Z",
+            "id": "6b1bf0d8b1d4a7843a1d2992",
+            "userInfo": {
+              "name": "Admin Demo",
+              "email": "admin@ehr.demo",
+              "role": "admin"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "UPDATE",
+            "resource": "Appointment",
+            "resourceId": "6b1bf0d8b1d4a7843a1d297c",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.214Z",
+            "id": "6b1bf0d8b1d4a7843a1d298a",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "CREATE",
+            "resource": "Appointment",
+            "resourceId": "6b1bf0d8b1d4a7843a1d297c",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 201,
+            "createdAt": "2026-12-11T12:47:20.200Z",
+            "id": "6b1bf0d8b1d4a7843a1d2981",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "CREATE",
+            "resource": "Note",
+            "resourceId": "6b1bf0d8b1d4a7843a1d2973",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 201,
+            "createdAt": "2026-12-11T12:47:20.188Z",
+            "id": "6b1bf0d8b1d4a7843a1d2978",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "READ",
+            "resource": "Note",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.173Z",
+            "id": "6b1bf0d8b1d4a7843a1d296f",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "UPDATE",
+            "resource": "Medication",
+            "resourceId": "6b1bf0d8b1d4a7843a1d2958",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.162Z",
+            "id": "6b1bf0d8b1d4a7843a1d2966",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "CREATE",
+            "resource": "Medication",
+            "resourceId": "6b1bf0d8b1d4a7843a1d2958",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 201,
+            "createdAt": "2026-12-11T12:47:20.148Z",
+            "id": "6b1bf0d8b1d4a7843a1d295d",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "READ",
+            "resource": "Medication",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.136Z",
+            "id": "6b1bf0d8b1d4a7843a1d2954",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Audit logs - filtered": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 10,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 10,
+        "totalPages": 1
+      },
+      "data": {
+        "auditLogs": [
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "READ",
+            "resource": "Note",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.173Z",
+            "id": "6b1bf0d8b1d4a7843a1d296f",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "READ",
+            "resource": "Medication",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.136Z",
+            "id": "6b1bf0d8b1d4a7843a1d2954",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "READ",
+            "resource": "LabResult",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.107Z",
+            "id": "6b1bf0d8b1d4a7843a1d2942",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b0e",
+            "action": "READ",
+            "resource": "Patient",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.085Z",
+            "id": "6b1bf0d8b1d4a7843a1d2935",
+            "userInfo": {
+              "name": "Dr. Ahmed Hassan",
+              "email": "doctor@ehr.demo",
+              "role": "doctor"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "action": "READ",
+            "resource": "Note",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.059Z",
+            "id": "6b1bf0d8b1d4a7843a1d2926",
+            "userInfo": {
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "role": "patient"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "action": "READ",
+            "resource": "Appointment",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.033Z",
+            "id": "6b1bf0d8b1d4a7843a1d2916",
+            "userInfo": {
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "role": "patient"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "action": "READ",
+            "resource": "Medication",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.021Z",
+            "id": "6b1bf0d8b1d4a7843a1d290d",
+            "userInfo": {
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "role": "patient"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "action": "READ",
+            "resource": "LabResult",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:20.004Z",
+            "id": "6b1bf0d8b1d4a7843a1d2904",
+            "userInfo": {
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "role": "patient"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "action": "READ",
+            "resource": "Patient",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:19.986Z",
+            "id": "6b1bf0d7b1d4a7843a1d28fb",
+            "userInfo": {
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "role": "patient"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          },
+          {
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "action": "READ",
+            "resource": "Patient",
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "ip": "127.0.0.1",
+            "statusCode": 200,
+            "createdAt": "2026-12-11T12:47:19.610Z",
+            "id": "6b1bf0d7b1d4a7843a1d28ec",
+            "userInfo": {
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "role": "patient"
+            },
+            "patientInfo": {
+              "name": "Sara Mohamed"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Stats": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "data": {
+        "stats": {
+          "users": 7,
+          "doctors": 3,
+          "patients": 3,
+          "admins": 1,
+          "activeUsers": 6,
+          "activeDoctors": 2,
+          "newUsersThisWeek": 7,
+          "appointments": {
+            "total": 6,
+            "scheduled": 3,
+            "completed": 1,
+            "cancelled": 2,
+            "today": 0
+          },
+          "auditLogsToday": 22
+        }
+      }
+    }
+  },
+  "Patients (no medical data)": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 3,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 3,
+        "totalPages": 1
+      },
+      "data": {
+        "patients": [
+          {
+            "id": "6b1bf0d7b1d4a7843a1d28f0",
+            "user": "6b1bf0d7b1d4a7843a1d28ee",
+            "name": "Sara Mohamed",
+            "email": "sara.new@ehr.demo",
+            "isActive": true,
+            "doctors": [],
+            "doctorsInfo": [],
+            "createdAt": "2026-12-11T12:47:19.682Z"
+          },
+          {
+            "id": "6b1bf0d40e61a1a827a89b18",
+            "user": "6b1bf0d30e61a1a827a89b14",
+            "name": "Omar Khaled",
+            "email": "patient2@ehr.demo",
+            "isActive": true,
+            "doctors": [
+              "6b1bf0d30e61a1a827a89b10"
+            ],
+            "doctorsInfo": [
+              {
+                "id": "6b1bf0d30e61a1a827a89b10",
+                "name": "Dr. Mona Ali",
+                "email": "doctor2@ehr.demo",
+                "specialty": "Internal Medicine",
+                "phone": "01023456789"
+              }
+            ],
+            "createdAt": "2026-12-11T12:47:16.022Z"
+          },
+          {
+            "id": "6b1bf0d40e61a1a827a89b16",
+            "user": "6b1bf0d30e61a1a827a89b12",
+            "name": "Sara Mohamed",
+            "email": "patient@ehr.demo",
+            "isActive": true,
+            "doctors": [
+              "6b1bf0d30e61a1a827a89b0e"
+            ],
+            "doctorsInfo": [
+              {
+                "id": "6b1bf0d30e61a1a827a89b0e",
+                "name": "Dr. Ahmed Hassan",
+                "email": "doctor@ehr.demo",
+                "specialty": "Cardiology",
+                "phone": "01012345678"
+              }
+            ],
+            "createdAt": "2026-12-11T12:47:16.020Z"
+          }
+        ]
+      }
+    }
+  },
+  "Appointments (no reason)": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 6,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 6,
+        "totalPages": 1
+      },
+      "data": {
+        "appointments": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-12-20T13:00:00.000Z",
+            "status": "scheduled",
+            "createdAt": "2026-12-11T12:47:16.058Z",
+            "updatedAt": "2026-12-11T12:47:16.058Z",
+            "id": "6b1bf0d40e61a1a827a89b38",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-12-20T10:00:00.000Z",
+            "status": "cancelled",
+            "createdAt": "2026-12-11T12:47:20.195Z",
+            "updatedAt": "2026-12-11T12:47:20.209Z",
+            "id": "6b1bf0d8b1d4a7843a1d297c",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b18",
+            "doctor": "6b1bf0d30e61a1a827a89b10",
+            "date": "2026-12-14T11:00:00.000Z",
+            "status": "scheduled",
+            "createdAt": "2026-12-11T12:47:16.062Z",
+            "updatedAt": "2026-12-11T12:47:16.062Z",
+            "id": "6b1bf0d40e61a1a827a89b3e",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b10",
+              "name": "Dr. Mona Ali",
+              "specialty": "Internal Medicine"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b18",
+              "name": "Omar Khaled",
+              "email": "patient2@ehr.demo",
+              "phone": "01188877766"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-12-13T10:00:00.000Z",
+            "status": "scheduled",
+            "createdAt": "2026-12-11T12:47:16.056Z",
+            "updatedAt": "2026-12-11T12:47:16.056Z",
+            "id": "6b1bf0d40e61a1a827a89b36",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-11-27T12:47:16.059Z",
+            "status": "completed",
+            "createdAt": "2026-12-11T12:47:16.059Z",
+            "updatedAt": "2026-12-11T12:47:16.059Z",
+            "id": "6b1bf0d40e61a1a827a89b3a",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "doctor": "6b1bf0d30e61a1a827a89b0e",
+            "date": "2026-11-11T12:47:16.060Z",
+            "status": "cancelled",
+            "createdAt": "2026-12-11T12:47:16.060Z",
+            "updatedAt": "2026-12-11T12:47:16.060Z",
+            "id": "6b1bf0d40e61a1a827a89b3c",
+            "doctorInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan",
+              "specialty": "Cardiology"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "All my lab results": {
+    "status": 200,
+    "body": {
+      "status": "success",
+      "results": 6,
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "total": 6,
+        "totalPages": 1
+      },
+      "data": {
+        "labResults": [
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Hemoglobin",
+            "value": 9.8,
+            "unit": "g/dL",
+            "referenceMin": 12,
+            "referenceMax": 16,
+            "date": "2026-12-06T12:47:16.034Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "low",
+            "createdAt": "2026-12-11T12:47:16.035Z",
+            "updatedAt": "2026-12-11T12:47:16.035Z",
+            "id": "6b1bf0d40e61a1a827a89b1e",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Fasting Glucose",
+            "value": 92,
+            "unit": "mg/dL",
+            "referenceMin": 70,
+            "referenceMax": 100,
+            "date": "2026-12-03T12:47:16.036Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "normal",
+            "createdAt": "2026-12-11T12:47:16.037Z",
+            "updatedAt": "2026-12-11T12:47:16.037Z",
+            "id": "6b1bf0d40e61a1a827a89b20",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Total Cholesterol",
+            "value": 238,
+            "unit": "mg/dL",
+            "referenceMin": 125,
+            "referenceMax": 200,
+            "date": "2026-11-29T12:47:16.039Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "high",
+            "createdAt": "2026-12-11T12:47:16.039Z",
+            "updatedAt": "2026-12-11T12:47:16.039Z",
+            "id": "6b1bf0d40e61a1a827a89b22",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Vitamin D",
+            "value": 18,
+            "unit": "ng/mL",
+            "referenceMin": 30,
+            "referenceMax": 100,
+            "date": "2026-11-21T12:47:16.040Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "low",
+            "createdAt": "2026-12-11T12:47:16.041Z",
+            "updatedAt": "2026-12-11T12:47:16.041Z",
+            "id": "6b1bf0d40e61a1a827a89b24",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Hemoglobin",
+            "value": 9.8,
+            "unit": "g/dL",
+            "referenceMin": 12,
+            "referenceMax": 16,
+            "date": "2026-11-20T09:30:00.000Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "low",
+            "createdAt": "2026-12-11T12:47:20.117Z",
+            "updatedAt": "2026-12-11T12:47:20.117Z",
+            "id": "6b1bf0d8b1d4a7843a1d2946",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          },
+          {
+            "patient": "6b1bf0d40e61a1a827a89b16",
+            "testName": "Creatinine",
+            "value": 0.8,
+            "unit": "mg/dL",
+            "referenceMin": 0.6,
+            "referenceMax": 1.2,
+            "date": "2026-11-16T12:47:16.042Z",
+            "orderedBy": "6b1bf0d30e61a1a827a89b0e",
+            "status": "normal",
+            "createdAt": "2026-12-11T12:47:16.043Z",
+            "updatedAt": "2026-12-11T12:47:16.043Z",
+            "id": "6b1bf0d40e61a1a827a89b26",
+            "orderedByInfo": {
+              "id": "6b1bf0d30e61a1a827a89b0e",
+              "name": "Dr. Ahmed Hassan"
+            },
+            "patientInfo": {
+              "id": "6b1bf0d40e61a1a827a89b16",
+              "name": "Sara Mohamed",
+              "email": "patient@ehr.demo",
+              "phone": "01000000000"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Patient": {
+    "status": 200,
+    "body": {
+      "resourceType": "Patient",
+      "id": "6b1bf0d40e61a1a827a89b16",
+      "meta": {
+        "lastUpdated": "2026-12-11T12:47:20.040Z"
+      },
+      "active": true,
+      "name": [
+        {
+          "use": "official",
+          "text": "Sara Mohamed",
+          "family": "Mohamed",
+          "given": [
+            "Sara"
+          ]
+        }
+      ],
+      "telecom": [
+        {
+          "system": "email",
+          "value": "patient@ehr.demo"
+        },
+        {
+          "system": "phone",
+          "value": "01000000000"
+        }
+      ],
+      "gender": "female",
+      "birthDate": "1994-05-12",
+      "address": [
+        {
+          "text": "Cairo, Egypt"
+        }
+      ],
+      "generalPractitioner": [
+        {
+          "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+          "display": "Dr. Ahmed Hassan"
+        }
+      ],
+      "extension": [
+        {
+          "url": "http://example.org/fhir/StructureDefinition/blood-type",
+          "valueString": "O+"
+        }
+      ]
+    }
+  },
+  "Observation": {
+    "status": 200,
+    "body": {
+      "resourceType": "Bundle",
+      "type": "searchset",
+      "total": 6,
+      "entry": [
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/Observation/6b1bf0d40e61a1a827a89b1e",
+          "resource": {
+            "resourceType": "Observation",
+            "id": "6b1bf0d40e61a1a827a89b1e",
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "laboratory",
+                    "display": "Laboratory"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "text": "Hemoglobin"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "effectiveDateTime": "2026-12-06T12:47:16.034Z",
+            "valueQuantity": {
+              "value": 9.8,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                    "code": "L",
+                    "display": "Low"
+                  }
+                ],
+                "text": "Low"
+              }
+            ],
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 12,
+                  "unit": "g/dL"
+                },
+                "high": {
+                  "value": 16,
+                  "unit": "g/dL"
+                }
+              }
+            ],
+            "performer": [
+              {
+                "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+                "display": "Dr. Ahmed Hassan"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/Observation/6b1bf0d40e61a1a827a89b20",
+          "resource": {
+            "resourceType": "Observation",
+            "id": "6b1bf0d40e61a1a827a89b20",
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "laboratory",
+                    "display": "Laboratory"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "text": "Fasting Glucose"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "effectiveDateTime": "2026-12-03T12:47:16.036Z",
+            "valueQuantity": {
+              "value": 92,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                    "code": "N",
+                    "display": "Normal"
+                  }
+                ],
+                "text": "Normal"
+              }
+            ],
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 70,
+                  "unit": "mg/dL"
+                },
+                "high": {
+                  "value": 100,
+                  "unit": "mg/dL"
+                }
+              }
+            ],
+            "performer": [
+              {
+                "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+                "display": "Dr. Ahmed Hassan"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/Observation/6b1bf0d40e61a1a827a89b22",
+          "resource": {
+            "resourceType": "Observation",
+            "id": "6b1bf0d40e61a1a827a89b22",
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "laboratory",
+                    "display": "Laboratory"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "text": "Total Cholesterol"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "effectiveDateTime": "2026-11-29T12:47:16.039Z",
+            "valueQuantity": {
+              "value": 238,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                    "code": "H",
+                    "display": "High"
+                  }
+                ],
+                "text": "High"
+              }
+            ],
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 125,
+                  "unit": "mg/dL"
+                },
+                "high": {
+                  "value": 200,
+                  "unit": "mg/dL"
+                }
+              }
+            ],
+            "performer": [
+              {
+                "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+                "display": "Dr. Ahmed Hassan"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/Observation/6b1bf0d40e61a1a827a89b24",
+          "resource": {
+            "resourceType": "Observation",
+            "id": "6b1bf0d40e61a1a827a89b24",
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "laboratory",
+                    "display": "Laboratory"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "text": "Vitamin D"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "effectiveDateTime": "2026-11-21T12:47:16.040Z",
+            "valueQuantity": {
+              "value": 18,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                    "code": "L",
+                    "display": "Low"
+                  }
+                ],
+                "text": "Low"
+              }
+            ],
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 30,
+                  "unit": "ng/mL"
+                },
+                "high": {
+                  "value": 100,
+                  "unit": "ng/mL"
+                }
+              }
+            ],
+            "performer": [
+              {
+                "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+                "display": "Dr. Ahmed Hassan"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/Observation/6b1bf0d8b1d4a7843a1d2946",
+          "resource": {
+            "resourceType": "Observation",
+            "id": "6b1bf0d8b1d4a7843a1d2946",
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "laboratory",
+                    "display": "Laboratory"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "text": "Hemoglobin"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "effectiveDateTime": "2026-11-20T09:30:00.000Z",
+            "valueQuantity": {
+              "value": 9.8,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                    "code": "L",
+                    "display": "Low"
+                  }
+                ],
+                "text": "Low"
+              }
+            ],
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 12,
+                  "unit": "g/dL"
+                },
+                "high": {
+                  "value": 16,
+                  "unit": "g/dL"
+                }
+              }
+            ],
+            "performer": [
+              {
+                "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+                "display": "Dr. Ahmed Hassan"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/Observation/6b1bf0d40e61a1a827a89b26",
+          "resource": {
+            "resourceType": "Observation",
+            "id": "6b1bf0d40e61a1a827a89b26",
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "laboratory",
+                    "display": "Laboratory"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "text": "Creatinine"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "effectiveDateTime": "2026-11-16T12:47:16.042Z",
+            "valueQuantity": {
+              "value": 0.8,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                    "code": "N",
+                    "display": "Normal"
+                  }
+                ],
+                "text": "Normal"
+              }
+            ],
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 0.6,
+                  "unit": "mg/dL"
+                },
+                "high": {
+                  "value": 1.2,
+                  "unit": "mg/dL"
+                }
+              }
+            ],
+            "performer": [
+              {
+                "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+                "display": "Dr. Ahmed Hassan"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "MedicationRequest": {
+    "status": 200,
+    "body": {
+      "resourceType": "Bundle",
+      "type": "searchset",
+      "total": 4,
+      "entry": [
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/MedicationRequest/6b1bf0d40e61a1a827a89b2e",
+          "resource": {
+            "resourceType": "MedicationRequest",
+            "id": "6b1bf0d40e61a1a827a89b2e",
+            "status": "active",
+            "intent": "order",
+            "medicationCodeableConcept": {
+              "text": "Ferrous sulfate"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "authoredOn": "2026-12-06T12:47:16.048Z",
+            "requester": {
+              "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+              "display": "Dr. Ahmed Hassan"
+            },
+            "dosageInstruction": [
+              {
+                "text": "325 mg - Twice daily"
+              }
+            ],
+            "dispenseRequest": {
+              "validityPeriod": {
+                "start": "2026-12-06T12:47:16.048Z"
+              }
+            }
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/MedicationRequest/6b1bf0d8b1d4a7843a1d2958",
+          "resource": {
+            "resourceType": "MedicationRequest",
+            "id": "6b1bf0d8b1d4a7843a1d2958",
+            "status": "stopped",
+            "intent": "order",
+            "medicationCodeableConcept": {
+              "text": "Ferrous sulfate"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "authoredOn": "2026-12-01T00:00:00.000Z",
+            "requester": {
+              "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+              "display": "Dr. Ahmed Hassan"
+            },
+            "dosageInstruction": [
+              {
+                "text": "325 mg - twice daily"
+              }
+            ],
+            "dispenseRequest": {
+              "validityPeriod": {
+                "start": "2026-12-01T00:00:00.000Z"
+              }
+            }
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/MedicationRequest/6b1bf0d40e61a1a827a89b30",
+          "resource": {
+            "resourceType": "MedicationRequest",
+            "id": "6b1bf0d40e61a1a827a89b30",
+            "status": "active",
+            "intent": "order",
+            "medicationCodeableConcept": {
+              "text": "Vitamin D3"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "authoredOn": "2026-11-21T12:47:16.050Z",
+            "requester": {
+              "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+              "display": "Dr. Ahmed Hassan"
+            },
+            "dosageInstruction": [
+              {
+                "text": "1000 IU - Once daily"
+              }
+            ],
+            "dispenseRequest": {
+              "validityPeriod": {
+                "start": "2026-11-21T12:47:16.050Z"
+              }
+            }
+          }
+        },
+        {
+          "fullUrl": "http://localhost:5055/api/v1/fhir/MedicationRequest/6b1bf0d40e61a1a827a89b32",
+          "resource": {
+            "resourceType": "MedicationRequest",
+            "id": "6b1bf0d40e61a1a827a89b32",
+            "status": "stopped",
+            "intent": "order",
+            "medicationCodeableConcept": {
+              "text": "Paracetamol"
+            },
+            "subject": {
+              "reference": "Patient/6b1bf0d40e61a1a827a89b16"
+            },
+            "authoredOn": "2026-11-01T12:47:16.051Z",
+            "requester": {
+              "reference": "Practitioner/6b1bf0d30e61a1a827a89b0e",
+              "display": "Dr. Ahmed Hassan"
+            },
+            "dosageInstruction": [
+              {
+                "text": "500 mg - When needed"
+              }
+            ],
+            "dispenseRequest": {
+              "validityPeriod": {
+                "start": "2026-11-01T12:47:16.051Z",
+                "end": "2026-11-11T12:47:16.051Z"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

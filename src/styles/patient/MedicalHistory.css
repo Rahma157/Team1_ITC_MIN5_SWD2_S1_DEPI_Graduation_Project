@@ -1,0 +1,279 @@
+
+.medical-history-page {
+  width: 100%;
+  color: #382b32;
+  animation: shifa-medicalhistory-medicalHistoryFade 0.4s ease;
+}
+
+.medical-history-page .medical-history-heading {
+  margin-bottom: 26px;
+}
+
+.medical-history-page .medical-history-heading h1 {
+  color: #4b1422;
+  font-size: 28px;
+  margin: 0 0 7px;
+}
+
+.medical-history-page .medical-history-heading p {
+  color: #917b83;
+  font-size: 14px;
+  margin: 0;
+}
+
+.medical-history-page .medical-history-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.medical-history-page .medical-history-tab {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 17px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  background: #fff;
+  color: #78636c;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.medical-history-page .medical-history-tab:hover {
+  transform: translateY(-3px);
+  border-color: #e6c4d1;
+  box-shadow: 0 6px 15px rgba(75, 20, 34, 0.09);
+}
+
+.medical-history-page .medical-history-tab.active {
+  background: #8f1738;
+  color: #fff;
+  box-shadow: 0 5px 13px rgba(143, 23, 56, 0.2);
+}
+
+.medical-history-page .medical-history-tab-count {
+  display: grid;
+  place-items: center;
+  min-width: 23px;
+  height: 23px;
+  padding: 0 5px;
+  border-radius: 50%;
+  background: #f7edf1;
+  color: #755665;
+  font-size: 11px;
+}
+
+.medical-history-page .medical-history-tab.active .medical-history-tab-count {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.medical-history-page .medical-history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.medical-history-page .medical-history-card {
+  min-height: 225px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #f0e3e8;
+  border-radius: 21px;
+  box-shadow: 0 5px 16px rgba(75, 20, 34, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.medical-history-page .medical-history-card:hover {
+  transform: translateY(-6px);
+  border-color: #e8c4d1;
+  box-shadow: 0 13px 28px rgba(75, 20, 34, 0.11);
+}
+
+.medical-history-page .medical-history-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.medical-history-page .medical-history-card-heading h2 {
+  color: #38242d;
+  font-size: 18px;
+  margin: 0;
+}
+
+.medical-history-page .medical-history-card-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fbf0f3;
+  color: #963d5c;
+  font-size: 17px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.medical-history-page .medical-history-card:hover .medical-history-card-icon {
+  transform: scale(1.12) rotate(-7deg);
+  background: #f5dfe7;
+}
+
+.medical-history-page .medical-history-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.medical-history-page .medical-history-item {
+  padding: 13px 16px;
+  border-radius: 15px;
+  background: #fbf0f3;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.medical-history-page .medical-history-item:hover {
+  transform: translateX(-4px);
+  background: #f7e5eb;
+}
+
+.medical-history-page[dir="ltr"] .medical-history-item:hover {
+  transform: translateX(4px);
+}
+
+.medical-history-page .medical-history-item h3 {
+  color: #693447;
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.medical-history-page .medical-history-item p {
+  color: #927e86;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.medical-history-page .medical-history-list {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #f0e3e8;
+  border-radius: 20px;
+  box-shadow: 0 5px 16px rgba(75, 20, 34, 0.05);
+}
+
+.medical-history-page .medical-history-list-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.medical-history-page .medical-history-list-heading h2 {
+  color: #4b1422;
+  font-size: 18px;
+  margin: 0 0 5px;
+}
+
+.medical-history-page .medical-history-list-heading p {
+  color: #927e86;
+  font-size: 13px;
+  margin: 0;
+}
+
+.medical-history-page .medical-history-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 12px;
+  border-top: 1px solid #f2e8ec;
+  transition: background 0.25s ease;
+}
+
+.medical-history-page .medical-history-list-item:hover {
+  background: #fdf7f9;
+}
+
+.medical-history-page .medical-history-list-item h3 {
+  color: #693447;
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.medical-history-page .medical-history-list-item p {
+  color: #927e86;
+  font-size: 12px;
+  margin: 0;
+}
+
+.medical-history-page .medical-history-list-item > span {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #e8f5ed;
+  color: #368558;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.medical-history-page .medical-history-disclaimer {
+  margin-top: 20px;
+  padding: 14px 17px;
+  border-radius: 13px;
+  background: #fbf0f3;
+  color: #89556a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@keyframes shifa-medicalhistory-medicalHistoryFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 750px) {
+  .medical-history-page .medical-history-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medical-history-page .medical-history-heading h1 {
+    font-size: 23px;
+  }
+
+  .medical-history-page .medical-history-tabs {
+    gap: 8px;
+  }
+
+  .medical-history-page .medical-history-tab {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .medical-history-page,
+  .medical-history-page * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.medical-history-page[data-bs-theme="dark"]{color:#f7eaec;}
+.medical-history-page[data-bs-theme="dark"] h1,.medical-history-page[data-bs-theme="dark"] h2,.medical-history-page[data-bs-theme="dark"] h3,.medical-history-page[data-bs-theme="dark"] p,.medical-history-page[data-bs-theme="dark"] label,.medical-history-page[data-bs-theme="dark"] strong{color:#f7eaec;}
+.medical-history-page[data-bs-theme="dark"] .medical-history-card,.medical-history-page[data-bs-theme="dark"] .medical-history-list {background:#1d1517;border-color:#33242a;color:#f7eaec;}
+.medical-history-page[data-bs-theme="dark"] input,.medical-history-page[data-bs-theme="dark"] select,.medical-history-page[data-bs-theme="dark"] textarea{background-color:#24191c;color:#f7eaec;border-color:#493037;}

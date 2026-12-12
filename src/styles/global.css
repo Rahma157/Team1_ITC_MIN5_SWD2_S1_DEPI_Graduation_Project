@@ -1,0 +1,59 @@
+:root {
+  --primary: #8e1a2d;
+  --primary-dark: #6b1020;
+  --primary-soft: #fbeef0;
+  --page-bg: #fcf0f2;
+  --card-bg: #ffffff;
+  --title: #2a0c13;
+  --muted: #8a7a7e;
+  --line: #f0dde1;
+  --ok: #1f9d55;
+  --ok-bg: #e3f6ea;
+  --warn: #c27a00;
+  --warn-bg: #fff3d6;
+  --bad: #d32f2f;
+  --bad-bg: #fde4e4;
+
+  --bs-primary: #8e1a2d;
+  --bs-primary-rgb: 142, 26, 45;
+  --bs-link-color: #8e1a2d;
+  --bs-link-color-rgb: 142, 26, 45;
+  --bs-link-hover-color: #6b1020;
+  --bs-link-hover-color-rgb: 107, 16, 32;
+  --bs-body-font-family: "Cairo", system-ui, sans-serif;
+}
+
+[data-bs-theme="dark"] {
+  --primary: #c8475b;
+  --primary-dark: #a83649;
+  --primary-soft: #2a1519;
+  --page-bg: #140e10;
+  --card-bg: #1d1517;
+  --title: #f7eaec;
+  --muted: #9b8a8e;
+  --line: #33242a;
+  --ok-bg: #12301f;
+  --warn-bg: #3a2c08;
+  --bad-bg: #3b1515;
+  --bs-body-bg: #140e10;
+  --bs-link-color: #c8475b;
+  --bs-link-color-rgb: 200, 71, 91;
+  --bs-link-hover-color: #a83649;
+  --bs-link-hover-color-rgb: 168, 54, 73;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--title);
+  font-family: "Cairo", system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--title);
+  font-weight: 700;
+}
+
+img {
+  max-width: 100%;
+}

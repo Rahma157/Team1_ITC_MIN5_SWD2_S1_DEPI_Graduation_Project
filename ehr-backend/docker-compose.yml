@@ -1,0 +1,36 @@
+# Backend + MongoDB only:  docker compose up --build   (full stack incl. frontend: ../docker-compose.yml)
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  api:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      mongo: { condition: service_healthy }
+    ports: ["5000:5000"]
+    environment:
+      NODE_ENV: production
+      PORT: 5000
+      MONGO_URI: mongodb://mongo:27017/ehr-portal
+      JWT_SECRET: ${JWT_SECRET:-change-me-please-use-a-long-random-string-0123456789}
+      CLIENT_URL: ${CLIENT_URL:-http://localhost:8080,http://localhost:5173}
+  # one-off:  docker compose --profile tools run --rm seed   (wipes + recreates the demo data)
+  seed:
+    build: .
+    profiles: ["tools"]
+    depends_on:
+      mongo: { condition: service_healthy }
+    environment:
+      NODE_ENV: development
+      MONGO_URI: mongodb://mongo:27017/ehr-portal
+      JWT_SECRET: ${JWT_SECRET:-change-me-please-use-a-long-random-string-0123456789}
+    command: ["node", "src/seed/seed.js"]
+volumes:
+  mongo-data:

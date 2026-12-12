@@ -1,0 +1,106 @@
+
+.hero {
+  background: linear-gradient(135deg, #8e1a2d, #4a0a16);
+  color: #fff;
+  padding: 3rem 0 6rem;
+  background-image: linear-gradient(to left, rgba(74, 10, 22, 0.92) 35%, rgba(74, 10, 22, 0.4)), var(--page-img);
+  background-size: cover;
+  background-position: center;
+}
+
+[dir="ltr"] .hero {
+  background-image: linear-gradient(to right, rgba(74, 10, 22, 0.92) 35%, rgba(74, 10, 22, 0.4)), var(--page-img);
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.hero p {
+  color: #f1d9de;
+  font-size: 1.15rem;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, #8e1a2d, #6b1020);
+  color: #fff;
+  border-radius: 24px;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.cta-box h2 {
+  color: #fff;
+}
+
+.role-page {
+  background-image: linear-gradient(rgba(74, 10, 22, 0.8), rgba(74, 10, 22, 0.8)), var(--page-img);
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.role-card {
+  display: block;
+  padding: 1.8rem;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s;
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+  color: inherit;
+}
+
+.login-side {
+  background-image: linear-gradient(transparent 40%, rgba(40, 6, 14, 0.85)), var(--side-img);
+  background-size: cover;
+  background-position: var(--side-pos, center);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 3rem;
+}
+
+.login-side h2 {
+  color: #fff;
+  font-size: 2rem;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: 0;
+  padding: 1rem 1.2rem;
+  text-align: start;
+  display: flex;
+  justify-content: space-between;
+  color: var(--title);
+  font-weight: 600;
+}
+
+@media (max-width: 991px) {
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+}

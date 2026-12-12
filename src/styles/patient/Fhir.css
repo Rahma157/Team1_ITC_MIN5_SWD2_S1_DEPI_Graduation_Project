@@ -1,0 +1,414 @@
+
+.fhir-page {
+  width: 100%;
+  color: #382b32;
+  animation: shifa-fhir-fhirFadeIn 0.4s ease;
+}
+
+.fhir-page .fhir-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.fhir-page .fhir-subtitle {
+  color: #a34c70;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.fhir-page .fhir-heading h1 {
+  color: #702b4a;
+  font-size: 27px;
+  margin: 8px 0;
+}
+
+.fhir-page .fhir-heading p,
+.fhir-page .fhir-details-header p {
+  color: #8d7d85;
+  font-size: 14px;
+  margin: 0;
+}
+
+.fhir-page .fhir-heading-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: #f8e8ef;
+  color: #8e3e60;
+  font-size: 26px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fhir-page .fhir-heading-icon:hover {
+  transform: rotate(-8deg) scale(1.1);
+  box-shadow: 0 8px 18px rgba(142, 62, 96, 0.18);
+}
+
+.fhir-page .fhir-status-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #f0e2e8;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 28px;
+  box-shadow: 0 5px 20px rgba(90, 35, 60, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fhir-page .fhir-status-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(90, 35, 60, 0.12);
+}
+
+.fhir-page .fhir-status-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: #e8f5ed;
+  color: #3a9a64;
+  font-size: 20px;
+}
+
+.fhir-page .fhir-status-text {
+  flex: 1;
+}
+
+.fhir-page .fhir-status-text h3 {
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+
+.fhir-page .fhir-status-text p {
+  color: #8d7d85;
+  font-size: 13px;
+  margin: 0;
+}
+
+.fhir-page .fhir-status-badge {
+  background: #e8f5ed;
+  color: #368558;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.fhir-page .fhir-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.fhir-page .fhir-section-title h2,
+.fhir-page .fhir-details-header h2 {
+  color: #702b4a;
+  font-size: 19px;
+  margin: 0;
+}
+
+.fhir-page .fhir-section-title span {
+  color: #9b7586;
+  font-size: 13px;
+}
+
+.fhir-page .fhir-records-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.fhir-page .fhir-record-card,
+.fhir-page .fhir-details-card {
+  background: #fff;
+  border: 1px solid #f0e2e8;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(90, 35, 60, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.fhir-page .fhir-record-card:hover,
+.fhir-page .fhir-details-card:hover {
+  transform: translateY(-5px);
+  border-color: #e4bfd0;
+  box-shadow: 0 14px 28px rgba(90, 35, 60, 0.11);
+}
+
+.fhir-page .fhir-record-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+
+.fhir-page .fhir-record-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #f8e8ef;
+  color: #8e3e60;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.fhir-page .fhir-record-card:hover .fhir-record-icon {
+  transform: scale(1.1) rotate(-7deg);
+}
+
+.fhir-page .fhir-record-card h3 {
+  font-size: 15px;
+  margin: 0 0 8px;
+  color: #382b32;
+}
+
+.fhir-page .fhir-record-card p {
+  color: #8e3e60;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.fhir-page .fhir-clickable-card {
+  cursor: pointer;
+}
+
+.fhir-page .fhir-clickable-card:focus-visible {
+  outline: 3px solid #c77e9b;
+  outline-offset: 3px;
+}
+
+.fhir-page .fhir-open-profile {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #a34c70;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.fhir-page .fhir-open-profile i {
+  transition: transform 0.3s ease;
+}
+
+.fhir-page .fhir-clickable-card:hover .fhir-open-profile i {
+  transform: translateX(-4px);
+}
+
+.fhir-page .fhir-edit-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border: 1px solid #efd5df;
+  border-radius: 9px;
+  background: #fff7fa;
+  color: #8e3e60;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.fhir-page .fhir-edit-btn:hover {
+  background: #8f1738;
+  border-color: #8f1738;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.fhir-page .fhir-measurement-value {
+  color: #8e3e60;
+  font-size: 16px !important;
+}
+
+.fhir-page .fhir-edit-area {
+  margin-top: 8px;
+}
+
+.fhir-page .fhir-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid #e7bfd0;
+  border-radius: 10px;
+  background: #fff9fb;
+}
+
+.fhir-page .fhir-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #702b4a;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.fhir-page .fhir-input-wrapper span {
+  color: #987487;
+  font-size: 12px;
+}
+
+.fhir-page .fhir-edit-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.fhir-page .fhir-save-btn,
+.fhir-page .fhir-cancel-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.fhir-page .fhir-save-btn {
+  background: #8f1738;
+  color: #fff;
+}
+
+.fhir-page .fhir-save-btn:hover {
+  background: #a72c50;
+  transform: translateY(-2px);
+}
+
+.fhir-page .fhir-cancel-btn {
+  background: #f5edf0;
+  color: #795a68;
+}
+
+.fhir-page .fhir-cancel-btn:hover {
+  background: #ead9e0;
+}
+
+.fhir-page .fhir-details-card {
+  margin-bottom: 25px;
+}
+
+.fhir-page .fhir-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #984466;
+  margin-bottom: 20px;
+}
+
+.fhir-page .fhir-details-header h2 {
+  margin-bottom: 7px;
+}
+
+.fhir-page .fhir-details-header > i {
+  font-size: 23px;
+}
+
+.fhir-page .fhir-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f2e9ed;
+  font-size: 14px;
+}
+
+.fhir-page .fhir-detail-row:last-of-type {
+  border-bottom: none;
+}
+
+.fhir-page .fhir-detail-row span {
+  color: #8d7d85;
+}
+
+.fhir-page .fhir-detail-row strong {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #57434d;
+}
+
+.fhir-page .fhir-detail-row .fhir-verified {
+  color: #368558;
+}
+
+.fhir-page .fhir-note {
+  background: #fbf3f6;
+  color: #8b536b;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 15px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@keyframes shifa-fhir-fhirFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 650px) {
+  .fhir-page .fhir-heading h1 {
+    font-size: 21px;
+  }
+
+  .fhir-page .fhir-records-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fhir-page .fhir-status-card {
+    flex-wrap: wrap;
+  }
+
+  .fhir-page .fhir-status-badge {
+    margin-inline-start: auto;
+  }
+
+  .fhir-page .fhir-detail-row {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fhir-page,
+  .fhir-page * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.fhir-page[data-bs-theme="dark"]{color:#f7eaec;}
+.fhir-page[data-bs-theme="dark"] h1,.fhir-page[data-bs-theme="dark"] h2,.fhir-page[data-bs-theme="dark"] h3,.fhir-page[data-bs-theme="dark"] p,.fhir-page[data-bs-theme="dark"] label,.fhir-page[data-bs-theme="dark"] strong{color:#f7eaec;}
+.fhir-page[data-bs-theme="dark"] .fhir-status-card,.fhir-page[data-bs-theme="dark"] .fhir-details-card,.fhir-page[data-bs-theme="dark"] .fhir-record-card {background:#1d1517;border-color:#33242a;color:#f7eaec;}
+.fhir-page[data-bs-theme="dark"] input,.fhir-page[data-bs-theme="dark"] select,.fhir-page[data-bs-theme="dark"] textarea{background-color:#24191c;color:#f7eaec;border-color:#493037;}
