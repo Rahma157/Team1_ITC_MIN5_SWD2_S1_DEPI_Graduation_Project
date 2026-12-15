@@ -101,7 +101,9 @@
   width: 170px;
   height: 180px;
   object-fit: contain;
-  border-radius: 16px;
+  object-position: center bottom;
+  background: transparent;
+  border: none;
   padding: 0;
   flex-shrink: 0;
   transform: scale(1.15);
