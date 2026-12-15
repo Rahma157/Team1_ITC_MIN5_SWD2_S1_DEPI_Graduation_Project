@@ -6,7 +6,7 @@ import { useLanguage } from "../../context/LanguageContext.jsx";
 import { useApi } from "../../hooks/useApi.js";
 import { api } from "../../services/api.js";
 import { formatTime } from "../../utils/format.js";
-import doctorImage from "../../assets/images/doctors/doctor-profile.png";
+import doctorImage from "../../assets/images/doctors/doctor-profile.jpeg";
 
 function DoctorHome() {
   const { lang } = useLanguage();
