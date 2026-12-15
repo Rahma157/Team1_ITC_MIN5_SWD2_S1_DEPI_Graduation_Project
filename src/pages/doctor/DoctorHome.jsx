@@ -41,7 +41,7 @@ function DoctorHome() {
         <img
           src={doctorImage}
           alt="Doctor"
-          style={{ width: "110px", height: "120px", objectFit: "contain", borderRadius: "16px", background: "#f1f5f9", padding: "5px", flexShrink: 0 }}
+          className="doctor-profile-image"
         />
       </div>
 
