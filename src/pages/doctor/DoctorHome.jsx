@@ -6,7 +6,6 @@ import { useLanguage } from "../../context/LanguageContext.jsx";
 import { useApi } from "../../hooks/useApi.js";
 import { api } from "../../services/api.js";
 import { formatTime } from "../../utils/format.js";
-import doctorImage from "../../assets/images/doctors/doctor-profile.jpeg";
 
 function DoctorHome() {
   const { lang } = useLanguage();
@@ -34,16 +33,10 @@ function DoctorHome() {
 
   return (
     <div>
-      <div className="d-flex align-items-center justify-content-between gap-3 mb-4">
-        <div className="flex-grow-1">
-          <PageHeader title={`${isArabic ? "أهلاً" : "Welcome"}, ${user?.name || ""}`} subtitle={isArabic ? "نظرة عامة على يومك" : "Your day at a glance"} />
-        </div>
-        <img
-          src={doctorImage}
-          alt="Doctor"
-          className="doctor-profile-image"
-        />
-      </div>
+      <PageHeader
+        title={`${isArabic ? "أهلاً" : "Welcome"}, ${user?.name || ""}`}
+        subtitle={isArabic ? "نظرة عامة على يومك" : "Your day at a glance"}
+      />
 
       <DataState loading={loading} error={error} onRetry={reload}>
         <div className="row g-3 mb-4">
