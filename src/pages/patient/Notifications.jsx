@@ -205,11 +205,7 @@ function Notifications() {
         </div>
       )}
 
-      <div className="notifications-demo-note">
-        {isArabic
-          ? 'هذه إشعارات تجريبية للواجهة الأمامية، وسيتم استبدالها بالإشعارات الفعلية عند ربط النظام بالـ Backend.'
-          : 'These are sample frontend notifications. They will be replaced with actual notifications when the backend is connected.'}
-      </div>
+      
       </DataState>
     </div>
   )
