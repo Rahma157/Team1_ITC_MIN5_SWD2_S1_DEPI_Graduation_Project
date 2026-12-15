@@ -98,13 +98,14 @@
 }
 
 .doctor-profile-image {
-  width: 130px;
-  height: 140px;
+  width: 170px;
+  height: 180px;
   object-fit: contain;
   border-radius: 16px;
   background: #f1f5f9;
-  padding: 5px;
+  padding: 0;
   flex-shrink: 0;
+  transform: scale(1.15);
 }
 
 @media (max-width: 576px) {
