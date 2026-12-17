@@ -1,5 +1,5 @@
 {
   "version": 2,
-  "functions": { "api/index.js": { "maxDuration": 30, "includeFiles": "node_modules/swagger-ui-dist/**" } },
+  "functions": { "api/index.js": { "maxDuration": 60, "includeFiles": "node_modules/swagger-ui-dist/**" } },
   "rewrites": [{ "source": "/(.*)", "destination": "/api" }]
 }
