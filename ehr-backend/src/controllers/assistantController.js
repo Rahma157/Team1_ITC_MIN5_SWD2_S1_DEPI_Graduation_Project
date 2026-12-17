@@ -47,20 +47,22 @@ exports.chat = catchAsync(async (req, res, next) => {
         headers: { 'content-type': 'application/json', authorization: `Bearer ${geminiKey}` },
         body: JSON.stringify({
           model: process.env.GEMINI_MODEL || 'gemini-flash-latest',
-          max_tokens: 700,
+          max_tokens: 2000,
+          reasoning_effort: 'low', // less "thinking" = faster replies
           messages: [{ role: 'system', content: system }, ...req.body.messages],
         }),
-        signal: AbortSignal.timeout(30000),
+        signal: AbortSignal.timeout(40000),
       });
     } else {
       upstream = await fetch('https://api.anthropic.com/v1/messages', {
         method: 'POST',
         headers: { 'content-type': 'application/json', 'x-api-key': env.anthropicApiKey, 'anthropic-version': '2023-06-01' },
         body: JSON.stringify({ model: env.anthropicModel, max_tokens: 700, system, messages: req.body.messages }),
-        signal: AbortSignal.timeout(30000),
+        signal: AbortSignal.timeout(40000),
       });
     }
-  } catch {
+  } catch (err) {
+    console.error('Assistant request failed:', err.name, err.message);
     return next(new AppError('The assistant did not answer in time. Please try again', 503));
   }
   if (!upstream.ok) {
